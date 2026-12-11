@@ -45,7 +45,6 @@ that create and use them.
 
 
 # Works Cited
-text-align: center
 
 <html lang="en">
 <head>
