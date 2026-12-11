@@ -46,7 +46,6 @@ that create and use them.
 
 # Works Cited
 text-align: center
-(add HTML code to do the hanging indentation, as seen below)
 
 <html lang="en">
 <head>
