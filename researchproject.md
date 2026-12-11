@@ -52,16 +52,18 @@ that create and use them.
     Isherwood, Sarah. “Graphics and semantics: The relationship between what is seen and what is meant in icon design.” <em>Lecture Notes in Computer Science</em>, 2009, p. 197, <a href="https://doi.org/10.1007/978-3-642-02728-4_21" target="_blank" style="color: inherit; text-decoration: underline;">https://doi.org/10.1007/978-3-642-02728-4_21</a>.
   </p>
 
+
   <p style="padding-left: 36px; text-indent: -36px; margin: 0; overflow-wrap: break-word;">
     Krampen, Martin. “Signs and Symbols in Graphic Communication.” <em>Design Quarterly</em>, no. 62, 1965, p. 13. <em>JSTOR</em>, <a href="https://doi.org/10.2307/4047303" target="_blank" style="color: inherit; text-decoration: underline;">https://doi.org/10.2307/4047303</a>. Accessed 10 Nov. 2026.
   </p>
+
 
   <p style="padding-left: 36px; text-indent: -36px; margin: 0; overflow-wrap: break-word;">
     Skaggs, Steven. “The semiotics of visual identity.” <em>The American Journal of Semiotics</em>, vol. 35, no. 3, 2019, p. 277, <a href="https://doi.org" target="_blank" style="color: inherit; text-decoration: underline;">https://doi.org</a>.
   </p>
 
+
   <p style="padding-left: 36px; text-indent: -36px; margin: 0; overflow-wrap: break-word;">
     Yılmaz, Ayça, and Kır, Bilal. “Symbolic narratives in graphic design: Semiotic Perspectives on Advertising Visuals.” <em>Bodrum Journal of Art and Design</em>, vol. 4, no. 1, 1 Feb. 2025, p. 40, <a href="https://doi.org" target="_blank" style="color: inherit; text-decoration: underline;">https://doi.org</a>.
   </p>
 
-</div>
