@@ -45,7 +45,7 @@ that create and use them.
 
 
 # Works Cited
-
+text-align: center
 (add HTML code to do the hanging indentation, as seen below)
 
 <html lang="en">
@@ -93,26 +93,25 @@ that create and use them.
 </head>
 <body>
   <main class="mla-container">
-    <h1>Works Cited</h1>
 
     <p class="citation">
-      Bobrie, François. “Visual Representations of Goods and Services through Their Brandings: The Semiotic Foundations of a Language of Brands.” <em>Recherche et Applications En Marketing (English Edition)</em>, vol. 33, no. 3, 23 Aug. 2018, p. 122, <a href="https://doi.org" target="_blank">https://doi.org</a>.
+      Bobrie, François. “Visual Representations of Goods and Services through Their Brandings: The Semiotic Foundations of a Language of Brands.” <em>Recherche et Applications En Marketing (English Edition)</em>, vol. 33, no. 3, 23 Aug. 2018, p. 122, <a href="https://doi.org/10.1177/2051570718791784." target="_blank">https://doi.org/10.1177/2051570718791784.</a>.
     </p>
 
     <p class="citation">
-      Isherwood, Sarah. “Graphics and Semantics: The Relationship between What Is Seen and What Is Meant in Icon Design.” <em>Lecture Notes in Computer Science</em>, 2009, p. 197, <a href="https://doi.org" target="_blank">https://doi.org</a>.
+      Isherwood, Sarah. “Graphics and Semantics: The Relationship between What Is Seen and What Is Meant in Icon Design.” <em>Lecture Notes in Computer Science</em>, 2009, p. 197, <a href="https://doi.org/10.1007/978-3-642-02728-4_21." target="_blank">https://doi.org/10.1007/978-3-642-02728-4_21.</a>.
     </p>
 
     <p class="citation">
-      Krampen, Martin. “Signs and Symbols in Graphic Communication.” <em>Design Quarterly</em>, no. 62, 1965, p. 13. <em>JSTOR</em>, <a href="https://doi.org" target="_blank">https://doi.org</a>. Accessed 10 Nov. 2026.
+      Krampen, Martin. “Signs and Symbols in Graphic Communication.” <em>Design Quarterly</em>, no. 62, 1965, p. 13. <em>JSTOR</em>, <a href="https://doi.org/10.2307/4047303." target="_blank">https://doi.org/10.2307/4047303.</a>. Accessed 10 Nov. 2026.
     </p>
 
     <p class="citation">
-      Skaggs, Steven. “The Semiotics of Visual Identity.” <em>The American Journal of Semiotics</em>, vol. 35, no. 3, 2019, p. 277, <a href="https://doi.org" target="_blank">https://doi.org</a>.
+      Skaggs, Steven. “The Semiotics of Visual Identity.” <em>The American Journal of Semiotics</em>, vol. 35, no. 3, 2019, p. 277, <a href=" https://doi.org/10.5840/ajs20201257." target="_blank"> https://doi.org/10.5840/ajs20201257.</a>.
     </p>
 
     <p class="citation">
-      Yılmaz, Ayça, and Bilal Kır. “Symbolic Narratives in Graphic Design: Semiotic Perspectives on Advertising Visuals.” <em>Bodrum Journal of Art and Design</em>, vol. 4, no. 1, 1 Feb. 2025, p. 40, <a href="https://doi.org" target="_blank">https://doi.org</a>.
+      Yılmaz, Ayça, and Bilal Kır. “Symbolic Narratives in Graphic Design: Semiotic Perspectives on Advertising Visuals.” <em>Bodrum Journal of Art and Design</em>, vol. 4, no. 1, 1 Feb. 2025, p. 40, <a href="https://doi.org/10.58850/bodrum.1600537." target="_blank">https://doi.org/10.58850/bodrum.1600537.</a>.
     </p>
   </main>
 </body>
