@@ -24,6 +24,7 @@ rather than words (Bobrie 122). Research in semiotics further suggests that the 
 people associate with symbols are shaped by cultural understanding and shared
 experiences rather than by the image itself (Krampen 13). As a result, even simple visual
 elements such as icons can carry complex cultural meanings.
+
 Recent studies of icon design emphasize that successful icons depend on the
 user’s ability to recognize symbolic references and connect them to prior knowledge
 (Isherwood 197). Other researchers note that cultural symbols remain influential in
@@ -34,6 +35,7 @@ graphic design, while visual elements can also shape broader cultural and ideolo
 messages (Yılmaz and Kır 40). These findings demonstrate that modern icon design is
 shaped not only by usability and aesthetics but also by cultural traditions and symbolic
 communication.
+
 By transforming this research into an interactive experience, the project encourages
 users to consider how symbols influence their understanding of the world and how cultural
 meanings are preserved, adapted, or reinterpreted through contemporary design.
